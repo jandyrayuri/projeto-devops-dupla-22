@@ -1,4 +1,3 @@
-cat > .github/workflows/pages.yml <<'FIM_YAML'
 name: Publicar site com status
 on:
   push:
@@ -46,5 +45,3 @@ jobs:
           path: site
       - id: deploy
         uses: actions/deploy-pages@v4
-FIM_YAML
-cat .github/workflows/pages.yml
